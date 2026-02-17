@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Sorry Aishmaa 💖</title>
+
+<style>
+body{
+    margin:0;
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(to bottom,#ffe6f2,#ffffff);
+    font-family:Arial, sans-serif;
+    text-align:center;
+
+
+/* HEAD */
+.head{
+    width:120px;
+    height:120px;
+    background:#ffd6e7;
+    border-radius:50%;
+    margin:auto;
+    position:relative;
+}
+
+/* HAIR */
+.hair{
+    width:140px;
+    height:90px;
+    background:#5a3e2b;
+    border-radius:80px 80px 40px 40px;
+    position:absolute;
+    top:-20px;
+    left:-10px;
+    z-index:-1;
+}
+
+/* EYES */
+.eye{
+    width:14px;
+    height:14px;
+    background:black;
+    border-radius:50%;
+    position:absolute;
+    top:45px;
+}
+
+.eye.left{left:35px;}
+.eye.right{right:35px;}
+
+/* SMILE */
+.mouth{
+    width:40px;
+    height:20px;
+    border-bottom:4px solid #ff4d88;
+    border-radius:50%;
+    position:absolute;
+    top:70px;
+    left:40px;
+}
+
+/* BODY */
+.body{
+    width:100px;
+    height:130px;
+    background:#ff99c8;
+    margin:auto;
+    border-radius:20px;
+    position:relative;
+}
+
+/* ARMS */
+.arm{
+    width:25px;
+    height:90px;
+    background:#ffd6e7;
+    position:absolute;
+    top:10px;
+    border-radius:20px;
+}
+
+.arm.left{left:-30px;}
+.arm.right{right:-30px;}
+
+/* LEGS */
+.legs{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:-5px;
+}
+
+.leg{
+    width:25px;
+    height:80px;
+    background:#ffd6e7;
+    border-radius:20px;
+}
+
+/* NOTE */
+.note{
+    margin-top:25px;
+    width:320px;
+    background:#fff0f5;
+    padding:18px;
+    border-radius:18px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    color:#d63384;
+    font-size:15px;
+    line-height:1.6;
+}
+</style>
+</head>
+
+<body>
+
+<div>
+
+    <div class="head">
+        <div class="hair"></div>
+        <div class="eye left"></div>
+        <div class="eye right"></div>
+        <div class="mouth"></div>
+    </div>
+
+    <div class="body">
+        <div class="arm left"></div>
+        <div class="arm right"></div>
+    </div>
+
+    <div class="legs">
+        <div class="leg"></div>
+        <div class="leg"></div>
+    </div>
+
+    <div class="note">
+        sorrry aishmaa for whtever i have done iam soo sorry for that <br>
+        i regret abt it daily and nak antu evar unaru nv thappa 💖
+    </div>
+
+</div>
+
+</body>
+</html>
